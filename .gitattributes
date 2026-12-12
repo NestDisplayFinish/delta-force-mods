@@ -1,0 +1,8 @@
+* linguist-vendored=false
+*.md linguist-documentation=true
+*.cs linguist-language=csharp linguist-detectable=true
+*.java linguist-language=Java linguist-detectable=true
+*.js linguist-language=JavaScript linguist-detectable=true
+*.rb linguist-language=Ruby linguist-detectable=true
+# vfw3-404d
+# bdp8ms
