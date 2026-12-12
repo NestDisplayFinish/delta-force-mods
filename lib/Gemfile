@@ -1,0 +1,6 @@
+# delta-force-mods gems (build mbkr-163935)
+source "https://rubygems.org"
+
+gem "rake"
+# 6dtn-7613
+# 769h5g
