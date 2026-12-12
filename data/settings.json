@@ -1,0 +1,17 @@
+{
+  "build": "mbkr-163935",
+  "stack": [
+    "ruby",
+    "csharp",
+    "java",
+    "javascript"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": false
+  },
+  "revision": 597,
+  "rev": "388d-5d9b"
+}
+# kbmm89
